@@ -1,0 +1,11 @@
+com\ecommerce\productservice\service\ProductService.class
+com\ecommerce\productservice\service\ProductServiceImpl.class
+com\ecommerce\productservice\ProductServiceApplication.class
+com\ecommerce\productservice\dto\ProductRequestDTO.class
+com\ecommerce\productservice\exception\ApiResponseError.class
+com\ecommerce\productservice\exception\GlobalExceptionHandler.class
+com\ecommerce\productservice\repository\ProductRepository.class
+com\ecommerce\productservice\exception\ResourceNotFoundException.class
+com\ecommerce\productservice\dto\ProductResponseDTO.class
+com\ecommerce\productservice\controller\ProductController.class
+com\ecommerce\productservice\entity\Product.class
